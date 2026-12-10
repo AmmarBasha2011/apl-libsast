@@ -3,7 +3,7 @@
  "package": "libsast",
  "version": "1.0.0",
  "title": "مكتبة libsast للغة APL",
- "description": "مكتبة libsast للغة APL. كلمات عربية للغة APL تلف حزمة libsast.",
+ "description": "تحليل أمني للشيفرة بأسماء عربية: المعايير والماسح.",
  "entry": "libsast_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
